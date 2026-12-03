@@ -1,0 +1,214 @@
+{
+  "judge_model": "azsydsttjnlbfjbgqnwd",
+  "metrics": [
+    "faithfulness",
+    "answer_relevancy",
+    "context_precision",
+    "context_recall",
+    "factual_correctness"
+  ],
+  "cases": [
+    {
+      "id": "transformer-core",
+      "question_type": "single-hop factual",
+      "difficulty": "easy",
+      "input_fingerprint": "63af31a1a77efabd32b917f93593764ff050f7ec122cb0c90a12f94159f07955",
+      "scores": {
+        "faithfulness": 0.8,
+        "answer_relevancy": 0.9313297744684749,
+        "context_precision": 0.999999999975,
+        "context_recall": 0.5,
+        "factual_correctness": 0.86
+      },
+      "errors": {}
+    },
+    {
+      "id": "react-mechanism",
+      "question_type": "single-hop factual",
+      "difficulty": "easy",
+      "input_fingerprint": "9c13b501e4a570e87bc437c88e3c17189e6efc9133c51b1a91a7e61d2b597f3f",
+      "scores": {
+        "answer_relevancy": 0.9888836216442289,
+        "context_precision": 0.99999999998,
+        "context_recall": 1.0,
+        "factual_correctness": 0.0,
+        "faithfulness": null
+      },
+      "errors": {
+        "faithfulness": "IncompleteOutputException: The output is incomplete due to a max_tokens length limit."
+      }
+    },
+    {
+      "id": "reflexion-learning",
+      "question_type": "single-hop factual",
+      "difficulty": "medium",
+      "input_fingerprint": "82161a7b38e741a78ff0d9aa9aeb9e3c248006b218a22f518d689f8f01d08204",
+      "scores": {
+        "answer_relevancy": 0.9521112225312982,
+        "context_precision": 0.99999999998,
+        "context_recall": 1.0,
+        "factual_correctness": 0.36,
+        "faithfulness": null
+      },
+      "errors": {
+        "faithfulness": "IncompleteOutputException: The output is incomplete due to a max_tokens length limit."
+      }
+    },
+    {
+      "id": "generative-agents-memory",
+      "question_type": "single-hop factual",
+      "difficulty": "medium",
+      "input_fingerprint": "f363a6e36794595c629179574926f5a88d858faf3ae9ac5c1d978721d0b550c1",
+      "scores": {
+        "answer_relevancy": 0.9945238134253883,
+        "context_precision": 0.99999999998,
+        "context_recall": 1.0,
+        "factual_correctness": null,
+        "faithfulness": null
+      },
+      "errors": {
+        "factual_correctness": "IncompleteOutputException: The output is incomplete due to a max_tokens length limit.",
+        "faithfulness": "IncompleteOutputException: The output is incomplete due to a max_tokens length limit."
+      }
+    },
+    {
+      "id": "anthropic-agent-building",
+      "question_type": "single-hop factual",
+      "difficulty": "medium",
+      "input_fingerprint": "e407048dcf6f3b4b629db2cac0ddfa03c5920c66cca8a69d23c3ef6868cc9251",
+      "scores": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9487961163670476,
+        "context_precision": 0.9166666666361111,
+        "context_recall": 1.0,
+        "factual_correctness": 0.0
+      },
+      "errors": {}
+    },
+    {
+      "id": "prompt-skill",
+      "question_type": "single-hop conceptual",
+      "difficulty": "medium",
+      "input_fingerprint": "6eea8da15b3b733ce44f91719681cb1a7f48ca1f4abf31cb006704c120699eaa",
+      "scores": {
+        "answer_relevancy": 0.983617078915438,
+        "context_precision": 0.8666666666377778,
+        "context_recall": 1.0,
+        "factual_correctness": null,
+        "faithfulness": null
+      },
+      "errors": {
+        "factual_correctness": "IncompleteOutputException: The output is incomplete due to a max_tokens length limit.",
+        "faithfulness": "IncompleteOutputException: The output is incomplete due to a max_tokens length limit."
+      }
+    },
+    {
+      "id": "dense-retrieval",
+      "question_type": "single-hop conceptual",
+      "difficulty": "medium",
+      "input_fingerprint": "46b01fa34cdf11c2abbacb82edec9656810a31f59c353c7233e37800ce00dbf5",
+      "scores": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9999998693240676,
+        "context_precision": 0.99999999998,
+        "context_recall": 1.0,
+        "factual_correctness": 0.0
+      },
+      "errors": {}
+    },
+    {
+      "id": "agent-roi",
+      "question_type": "single-hop conceptual",
+      "difficulty": "medium",
+      "input_fingerprint": "90e1fecee0d80b5ac0aa02b395b9835601607594535d2f1ea6d24e4f0177116b",
+      "scores": {
+        "answer_relevancy": 0.9981218432058023,
+        "context_recall": 1.0,
+        "factual_correctness": null,
+        "faithfulness": null,
+        "context_precision": 0.99999999998
+      },
+      "errors": {
+        "factual_correctness": "IncompleteOutputException: The output is incomplete due to a max_tokens length limit.",
+        "faithfulness": "IncompleteOutputException: The output is incomplete due to a max_tokens length limit."
+      }
+    },
+    {
+      "id": "human-ai-guidelines",
+      "question_type": "single-hop list",
+      "difficulty": "medium",
+      "input_fingerprint": "e557008a4d3a3754576366ff30ab58628add32d2cdbff4924e557f90ba3590db",
+      "scores": {
+        "answer_relevancy": 0.992321729298264,
+        "context_precision": 0.9999999999,
+        "context_recall": 0.0,
+        "factual_correctness": 0.0,
+        "faithfulness": null
+      },
+      "errors": {
+        "faithfulness": "IncompleteOutputException: The output is incomplete due to a max_tokens length limit."
+      }
+    },
+    {
+      "id": "agents-matter-evaluation",
+      "question_type": "single-hop conceptual",
+      "difficulty": "hard",
+      "input_fingerprint": "e284e24b7a4bf77c057f298bf54a1c05a8339456e78a4fd5af204dcfb9df492c",
+      "scores": {
+        "answer_relevancy": 0.9778483106054949,
+        "context_precision": 0.999999999975,
+        "context_recall": 1.0,
+        "faithfulness": null,
+        "factual_correctness": null
+      },
+      "errors": {
+        "faithfulness": "IncompleteOutputException: The output is incomplete due to a max_tokens length limit.",
+        "factual_correctness": "IncompleteOutputException: The output is incomplete due to a max_tokens length limit."
+      }
+    },
+    {
+      "id": "react-vs-reflexion",
+      "question_type": "cross-document comparison",
+      "difficulty": "hard",
+      "input_fingerprint": "0fc1b6e1732aaddcd88679bf085a9ca50318f7680c370ed25903bfa94a0b3641",
+      "scores": {
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.0,
+        "context_precision": 0.49999999995,
+        "context_recall": 0.5,
+        "factual_correctness": 0.0
+      },
+      "errors": {}
+    },
+    {
+      "id": "agents-design-tradeoff",
+      "question_type": "cross-document synthesis",
+      "difficulty": "hard",
+      "input_fingerprint": "4221293942a51198dbe59d4adf677dfe87f8774cabeb6f5728dfdbbc7df548a0",
+      "scores": {
+        "answer_relevancy": 0.8913234671848512,
+        "context_recall": 1.0,
+        "factual_correctness": 0.0,
+        "faithfulness": null,
+        "context_precision": 0.99999999998
+      },
+      "errors": {
+        "faithfulness": "IncompleteOutputException: The output is incomplete due to a max_tokens length limit."
+      }
+    },
+    {
+      "id": "reworded-transformer",
+      "question_type": "paraphrase / single-hop factual",
+      "difficulty": "easy",
+      "input_fingerprint": "2f75fe0af25085f27e1560a6cafe1edfc683e76c0bf0a8366452b7cfdd68a807",
+      "scores": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.9722766314142056,
+        "context_precision": 0.999999999975,
+        "context_recall": 1.0,
+        "factual_correctness": 0.5
+      },
+      "errors": {}
+    }
+  ]
+}

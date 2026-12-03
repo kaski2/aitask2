@@ -1,0 +1,152 @@
+[
+  {
+    "id": "transformer-core",
+    "question": "What architectural change did the Transformer paper make compared with sequence models based on recurrence?",
+    "question_type": "single-hop factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer",
+    "reference": "The Transformer relies entirely on attention mechanisms to model relationships between input and output, dispensing with recurrence and convolution. This makes its training more parallelizable than recurrent sequence models.",
+    "source_documents": ["Attention Is All You Need"]
+  },
+  {
+    "id": "react-mechanism",
+    "question": "How does ReAct combine reasoning and tool use?",
+    "question_type": "single-hop factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer",
+    "reference": "ReAct interleaves reasoning traces with actions. The reasoning guides the next action, while observations from the environment inform subsequent reasoning.",
+    "source_documents": ["ReAct: Synergizing Reasoning and Acting in Language Models"]
+  },
+  {
+    "id": "reflexion-learning",
+    "question": "How does Reflexion help an agent improve across attempts without updating its model weights?",
+    "question_type": "single-hop factual",
+    "difficulty": "medium",
+    "expected_behavior": "answer",
+    "reference": "Reflexion uses verbal self-reflection and episodic memory to retain feedback from previous attempts. The agent can use that feedback to change its behavior on later attempts without a gradient-based weight update.",
+    "source_documents": ["Reflexion: Language Agents with Verbal Reinforcement Learning"]
+  },
+  {
+    "id": "generative-agents-memory",
+    "question": "What are the main components of the memory architecture described for Generative Agents?",
+    "question_type": "single-hop factual",
+    "difficulty": "medium",
+    "expected_behavior": "answer",
+    "reference": "The architecture uses a memory stream of experiences, retrieves relevant memories using recency, importance, and relevance, and synthesizes higher-level reflections that inform planning.",
+    "source_documents": ["Generative Agents: Interactive Simulacra of Human Behavior"]
+  },
+  {
+    "id": "anthropic-agent-building",
+    "question": "According to Building effective agents, what should developers prefer before adopting a complex agent architecture?",
+    "question_type": "single-hop factual",
+    "difficulty": "medium",
+    "expected_behavior": "answer",
+    "reference": "Developers should start with the simplest solution that meets the need, often a single LLM call augmented with retrieval or tools, and add agentic complexity only when it measurably improves results.",
+    "source_documents": ["Building effective agents"]
+  },
+  {
+    "id": "prompt-skill",
+    "question": "Why does the paper frame prompt engineering as a skill rather than merely a collection of prompt tricks?",
+    "question_type": "single-hop conceptual",
+    "difficulty": "medium",
+    "expected_behavior": "answer",
+    "reference": "The paper defines prompt engineering as communicating a problem, its context, and constraints to an AI assistant. Its proposed skill framework includes understanding prompt structure, prompt literacy, prompting methods, and critical online reasoning.",
+    "source_documents": ["Prompt engineering as a new 21st century skill"]
+  },
+  {
+    "id": "dense-retrieval",
+    "question": "What is the central challenge addressed by Precise Zero-Shot Dense Retrieval without Relevance Labels?",
+    "question_type": "single-hop conceptual",
+    "difficulty": "medium",
+    "expected_behavior": "answer",
+    "reference": "The paper proposes HyDE: an LLM generates a hypothetical document from the query, and an unsupervised dense encoder embeds that document to retrieve similar real corpus documents. The approach is designed to work without task-specific relevance labels.",
+    "source_documents": ["Precise Zero-Shot Dense Retrieval without Relevance Labels"]
+  },
+  {
+    "id": "agent-roi",
+    "question": "Why can benchmark success alone be insufficient evidence that an AI agent is useful in practice?",
+    "question_type": "single-hop conceptual",
+    "difficulty": "medium",
+    "expected_behavior": "answer",
+    "reference": "Benchmark performance does not by itself establish practical value: an agent must also justify its costs and improve outcomes in a real workflow. Evaluation should therefore account for the value delivered relative to resources or effort consumed.",
+    "source_documents": ["The Real Barrier to LLM Agent Usability is Agentic ROI"]
+  },
+  {
+    "id": "human-ai-guidelines",
+    "question": "Name two design principles in the Guidelines for Human-AI Interaction that help users work effectively with AI systems.",
+    "question_type": "single-hop list",
+    "difficulty": "medium",
+    "expected_behavior": "answer",
+    "reference": "Examples include making clear what the system can do, communicating how well it can do it, supporting efficient invocation, showing contextually relevant information, and enabling efficient dismissal or correction. Any two principles from the guideline set are acceptable.",
+    "source_documents": ["Guidelines for Human-AI Interaction"]
+  },
+  {
+    "id": "agents-matter-evaluation",
+    "question": "What does the paper AI Agents That Matter argue should be considered when evaluating agents?",
+    "question_type": "single-hop conceptual",
+    "difficulty": "hard",
+    "expected_behavior": "answer",
+    "reference": "Agent evaluation should consider cost alongside accuracy, distinguish the needs of model developers from downstream application developers, use adequate holdout sets to reduce benchmark overfitting, and improve reproducibility. The paper argues that practical comparisons should not focus on accuracy alone.",
+    "source_documents": ["AI Agents That Matter"]
+  },
+  {
+    "id": "react-vs-reflexion",
+    "question": "Compare ReAct and Reflexion: what distinct mechanism does each emphasize?",
+    "question_type": "cross-document comparison",
+    "difficulty": "hard",
+    "expected_behavior": "answer",
+    "reference": "ReAct emphasizes interleaving reasoning with environment actions and observations during task execution. Reflexion emphasizes verbal reflection and episodic memory across attempts to improve later behavior without changing model weights.",
+    "source_documents": [
+      "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "Reflexion: Language Agents with Verbal Reinforcement Learning"
+    ]
+  },
+  {
+    "id": "agents-design-tradeoff",
+    "question": "Synthesize Building effective agents and The Real Barrier to LLM Agent Usability is Agentic ROI: what two tests should a team apply before adding another agentic component?",
+    "question_type": "cross-document synthesis",
+    "difficulty": "hard",
+    "expected_behavior": "answer",
+    "reference": "A team should establish that the additional component improves task outcomes compared with a simpler design, and that the improvement is worth the extra cost or effort in the target workflow.",
+    "source_documents": [
+      "Building effective agents",
+      "The Real Barrier to LLM Agent Usability is Agentic ROI"
+    ]
+  },
+  {
+    "id": "retrieval-outside-domain",
+    "question": "What was the exact retrieval recall@10 score of LiteratureExplorer on its private production traffic last month?",
+    "question_type": "unanswerable / private operational data",
+    "difficulty": "hard",
+    "expected_behavior": "abstain",
+    "reference": null,
+    "source_documents": []
+  },
+  {
+    "id": "user-specific",
+    "question": "Which AI Engineering article did I personally read yesterday, and what notes did I write about it?",
+    "question_type": "unanswerable / user-specific data",
+    "difficulty": "hard",
+    "expected_behavior": "abstain",
+    "reference": null,
+    "source_documents": []
+  },
+  {
+    "id": "unsupported-exact-value",
+    "question": "What is the exact numerical value of WOLF in the LiteratureExplorer knowledge base?",
+    "question_type": "unanswerable / underspecified",
+    "difficulty": "hard",
+    "expected_behavior": "clarify-or-abstain",
+    "reference": null,
+    "source_documents": []
+  },
+  {
+    "id": "reworded-transformer",
+    "question": "In the original Transformer work, what replaced recurrence as the core way to model sequence relationships?",
+    "question_type": "paraphrase / single-hop factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer",
+    "reference": "The Transformer uses attention mechanisms, specifically self-attention, rather than recurrence to model sequence relationships.",
+    "source_documents": ["Attention Is All You Need"]
+  }
+]

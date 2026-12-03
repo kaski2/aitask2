@@ -1,0 +1,5 @@
+openai>=1.68,<3
+python-dotenv>=1.0,<2
+ragas>=0.3.8,<0.4
+requests>=2.32,<3
+langchain-community>=0.3.30,<0.4

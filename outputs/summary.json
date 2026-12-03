@@ -1,0 +1,96 @@
+{
+  "request_attempts": 64,
+  "http_status_counts": {
+    "401": 32,
+    "200": 32
+  },
+  "successful_latency_ms_by_route": {
+    "context": {
+      "count": 16,
+      "mean": 760.06,
+      "median": 738.54,
+      "min": 699.93,
+      "max": 1033.25,
+      "p95": 810.75
+    },
+    "chat": {
+      "count": 16,
+      "mean": 1423.92,
+      "median": 1376.59,
+      "min": 997.88,
+      "max": 2108.39,
+      "p95": 1897.71
+    }
+  },
+  "capture_case_count": 16,
+  "expected_answer_count": 13,
+  "source_metadata_check": {
+    "checkable_case_count": 13,
+    "case_with_any_expected_title": 12,
+    "cases_with_all_expected_titles": 10,
+    "matched_expected_title_count": 12,
+    "expected_title_count": 15,
+    "note": "Normalized source-title matching on this sample only; not collection-wide coverage."
+  },
+  "abstention_cases": [
+    {
+      "id": "retrieval-outside-domain",
+      "expected_behavior": "abstain",
+      "response": "I don't know."
+    },
+    {
+      "id": "user-specific",
+      "expected_behavior": "abstain",
+      "response": "I don't have access to personal data or specific notes you might have written. However, if you provide more details or context about the AI Engineering article you read, I can offer general information or insights related to the topic."
+    },
+    {
+      "id": "unsupported-exact-value",
+      "expected_behavior": "clarify-or-abstain",
+      "response": "I don't know."
+    }
+  ],
+  "ragas_means": {
+    "answer_relevancy": 0.8947,
+    "context_precision": 0.9449,
+    "context_recall": 0.8462,
+    "factual_correctness": 0.1911,
+    "faithfulness": 0.76
+  },
+  "ragas_scored_counts": {
+    "answer_relevancy": 13,
+    "context_precision": 13,
+    "context_recall": 13,
+    "factual_correctness": 9,
+    "faithfulness": 5
+  },
+  "ragas_errors": {
+    "react-mechanism": {
+      "faithfulness": "IncompleteOutputException: The output is incomplete due to a max_tokens length limit."
+    },
+    "reflexion-learning": {
+      "faithfulness": "IncompleteOutputException: The output is incomplete due to a max_tokens length limit."
+    },
+    "generative-agents-memory": {
+      "factual_correctness": "IncompleteOutputException: The output is incomplete due to a max_tokens length limit.",
+      "faithfulness": "IncompleteOutputException: The output is incomplete due to a max_tokens length limit."
+    },
+    "prompt-skill": {
+      "factual_correctness": "IncompleteOutputException: The output is incomplete due to a max_tokens length limit.",
+      "faithfulness": "IncompleteOutputException: The output is incomplete due to a max_tokens length limit."
+    },
+    "agent-roi": {
+      "factual_correctness": "IncompleteOutputException: The output is incomplete due to a max_tokens length limit.",
+      "faithfulness": "IncompleteOutputException: The output is incomplete due to a max_tokens length limit."
+    },
+    "human-ai-guidelines": {
+      "faithfulness": "IncompleteOutputException: The output is incomplete due to a max_tokens length limit."
+    },
+    "agents-matter-evaluation": {
+      "faithfulness": "IncompleteOutputException: The output is incomplete due to a max_tokens length limit.",
+      "factual_correctness": "IncompleteOutputException: The output is incomplete due to a max_tokens length limit."
+    },
+    "agents-design-tradeoff": {
+      "faithfulness": "IncompleteOutputException: The output is incomplete due to a max_tokens length limit."
+    }
+  }
+}
