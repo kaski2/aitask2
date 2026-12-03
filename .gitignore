@@ -152,6 +152,8 @@ activemq-data/
 # Environments
 .env
 .envrc
+.env.*
+!.env.example
 .venv
 env/
 venv/
@@ -210,6 +212,7 @@ tempCodeRunnerFile.py
 
 # Ruff stuff:
 .ruff_cache/
+
 
 # PyPI configuration file
 .pypirc
